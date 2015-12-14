@@ -78,10 +78,8 @@ The first LTIB installation builds only the programming images for the TPAC 1007
 
 The procedure below will update the LTIB, kernel and busybox configurations, RPM spec files and the LTIB script, and will rebuild the target packages.
 
-**NOTE that the steps below will erase the sources expanded under the RPM build tree and the existing target RPMs.  
-Make sure that you have saved any local changes before starting it.**
-
-**IMPORTANT! Note that the updates do _NOT_ include any changes to the archives and the patches under LTIB LPP (Local Package Pool) repository. These are seldom changed, but they are nevertheless essential for the consistency and correctness of a build. Use them with care and NEVER USE AN UPDATED LTIB INSTALLATION TO GENERATE PRODUCTION IMAGES!**
+**NOTE: the steps below will erase the sources expanded under the RPM build tree and any existing target RPM.  
+Make sure that you have saved any local changes before starting.**
 
 1. go to the _top-level installation directory_ (let's assume that it is `<installdir>`)
 
@@ -114,8 +112,6 @@ Make sure that you have saved any local changes before starting it.**
 ### Generate updates
 
 With this procedure can be generated and uploaded to the git repository local changes made to LTIB, kernel and busybox configurations, RPM spec files and the LTIB script.
-
-**IMPORTANT! Note that the generated updates do _NOT_ include any of the changes to the archives and patches under LTIB LPP (Local Package Pool) repository. These are seldom changed, but they are nevertheless essential for the consistency and correctness of a build.**
 
 The steps are:
 
